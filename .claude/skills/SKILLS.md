@@ -309,6 +309,7 @@ Read in this order if you can only load a slice. Item 21 is the always-on pair.
 | 19 | [`isaac-sim-validator`](isaac-sim-validator/SKILL.md) | Final QA gate before delivery |
 | 20 | [`occupancy-map`](occupancy-map/SKILL.md) | Generate ROS-compatible occupancy maps from USD warehouses |
 | 21 | [`meta-skills`](meta-skills/SKILL.md) + [`skill-distillation`](skill-distillation/SKILL.md) | Always-on pair: navigation + step-5 capture |
+| 22 | [`simbench-scenegen`](simbench-scenegen/SKILL.md) | SimBench task/asset DB → Isaac scene (adapted from sim_benchmark's sim-scenegen; solver stays upstream) |
 
 ---
 

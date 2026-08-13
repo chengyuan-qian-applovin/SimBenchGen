@@ -1,0 +1,5432 @@
+{
+ "taco_bowl_0": {
+  "type": "bowl",
+  "original": "022_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231005_186",
+    "taco_20231013_278",
+    "taco_20231027_037"
+   ],
+   "dust_o": [
+    "taco_20231005_187"
+   ],
+   "empty_o": [
+    "taco_20230930_122",
+    "taco_20231031_042"
+   ],
+   "empty_s": [
+    "taco_20230930_124",
+    "taco_20231031_046"
+   ],
+   "measure_o": [
+    "taco_20231104_087"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20231013_279",
+    "taco_20231020_254",
+    "taco_20231024_106",
+    "taco_20231024_107",
+    "taco_20231024_108",
+    "taco_20231024_110",
+    "taco_20231024_111",
+    "taco_20231027_083",
+    "taco_20231031_156",
+    "taco_20231105_033",
+    "taco_20231105_037"
+   ],
+   "pour_o": [
+    "taco_20230930_121",
+    "taco_20231031_041"
+   ],
+   "pour_s": [
+    "taco_20230927_017",
+    "taco_20230930_123",
+    "taco_20231031_045"
+   ],
+   "put_in_s": [
+    "taco_20230927_013",
+    "taco_20230927_015"
+   ],
+   "put_out_s": [
+    "taco_20231013_030"
+   ],
+   "scrape_off_o": [
+    "taco_20231024_109"
+   ],
+   "skim_off_s": [
+    "taco_20230927_014",
+    "taco_20230927_016"
+   ],
+   "smear_o": [
+    "taco_20231104_026"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_bowl_1": {
+  "type": "bowl",
+  "original": "023_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231005_188",
+    "taco_20231013_280",
+    "taco_20231103_027"
+   ],
+   "dust_o": [
+    "taco_20231005_189"
+   ],
+   "empty_o": [
+    "taco_20231031_050"
+   ],
+   "empty_s": [
+    "taco_20230927_022",
+    "taco_20230929_032",
+    "taco_20231031_054"
+   ],
+   "measure_o": [
+    "taco_20231104_089"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20230926_005",
+    "taco_20230926_006",
+    "taco_20231013_281",
+    "taco_20231020_256",
+    "taco_20231024_119",
+    "taco_20231024_122",
+    "taco_20231024_123",
+    "taco_20231027_085",
+    "taco_20231031_158",
+    "taco_20231105_043",
+    "taco_20231105_045",
+    "taco_20231105_047",
+    "taco_20231105_050",
+    "taco_20231105_053"
+   ],
+   "pour_o": [
+    "taco_20230929_029",
+    "taco_20231031_049"
+   ],
+   "pour_s": [
+    "taco_20230927_021",
+    "taco_20230929_031",
+    "taco_20231031_053"
+   ],
+   "put_in_s": [
+    "taco_20230927_019",
+    "taco_20230929_013"
+   ],
+   "put_out_s": [
+    "taco_20231013_033"
+   ],
+   "scrape_off_o": [
+    "taco_20231024_121"
+   ],
+   "skim_off_s": [
+    "taco_20230927_020",
+    "taco_20230929_016"
+   ],
+   "smear_o": [
+    "taco_20231104_027"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_bowl_10": {
+  "type": "bowl",
+  "original": "193_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231013_298",
+    "taco_20231027_033"
+   ],
+   "dust_o": [
+    "taco_20231103_185"
+   ],
+   "empty_o": [
+    "taco_20231019_018"
+   ],
+   "empty_s": [
+    "taco_20231013_164",
+    "taco_20231019_022",
+    "taco_20231027_123"
+   ],
+   "measure_o": [
+    "taco_20231104_097"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20231013_140",
+    "taco_20231013_299",
+    "taco_20231024_189",
+    "taco_20231024_191",
+    "taco_20231024_194",
+    "taco_20231024_196",
+    "taco_20231024_199",
+    "taco_20231031_166",
+    "taco_20231105_001",
+    "taco_20231105_003",
+    "taco_20231105_005"
+   ],
+   "pour_o": [
+    "taco_20231019_017"
+   ],
+   "pour_s": [
+    "taco_20231013_163",
+    "taco_20231019_021",
+    "taco_20231027_122"
+   ],
+   "put_in_s": [
+    "taco_20231013_160",
+    "taco_20231020_176"
+   ],
+   "put_out_o": [
+    "taco_20231013_141"
+   ],
+   "put_out_s": [
+    "taco_20231013_146",
+    "taco_20231020_177"
+   ],
+   "scrape_off_o": [
+    "taco_20231024_192"
+   ],
+   "skim_off_o": [
+    "taco_20231013_142"
+   ],
+   "skim_off_s": [
+    "taco_20231013_162",
+    "taco_20231020_178"
+   ],
+   "smear_o": [
+    "taco_20231104_043"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_bowl_11": {
+  "type": "bowl",
+  "original": "194_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231027_035"
+   ],
+   "dust_o": [
+    "taco_20231103_187"
+   ],
+   "empty_o": [
+    "taco_20231013_134",
+    "taco_20231019_026"
+   ],
+   "empty_s": [
+    "taco_20231013_139",
+    "taco_20231019_030",
+    "taco_20231027_139"
+   ],
+   "measure_o": [
+    "taco_20231104_099"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20231013_130",
+    "taco_20231024_201",
+    "taco_20231024_202",
+    "taco_20231024_203",
+    "taco_20231024_205",
+    "taco_20231024_206",
+    "taco_20231031_168"
+   ],
+   "pour_o": [
+    "taco_20231013_163",
+    "taco_20231019_025"
+   ],
+   "pour_s": [
+    "taco_20231013_138",
+    "taco_20231019_029",
+    "taco_20231027_138"
+   ],
+   "put_in_s": [
+    "taco_20231013_135",
+    "taco_20231020_182"
+   ],
+   "put_out_o": [
+    "taco_20231013_131"
+   ],
+   "put_out_s": [
+    "taco_20231013_136",
+    "taco_20231020_183"
+   ],
+   "scrape_off_o": [
+    "taco_20231024_204"
+   ],
+   "skim_off_o": [
+    "taco_20231013_132"
+   ],
+   "skim_off_s": [
+    "taco_20231013_137",
+    "taco_20231020_184"
+   ],
+   "smear_o": [
+    "taco_20231104_045"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_bowl_2": {
+  "type": "bowl",
+  "original": "024_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20230919_036",
+    "taco_20231103_030",
+    "taco_20231103_205"
+   ],
+   "dust_o": [
+    "taco_20231005_191"
+   ],
+   "empty_s": [
+    "taco_20230928_022"
+   ],
+   "measure_o": [
+    "taco_20231104_091"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20230926_007",
+    "taco_20230926_009",
+    "taco_20231020_259",
+    "taco_20231024_131",
+    "taco_20231024_134",
+    "taco_20231024_135",
+    "taco_20231027_087",
+    "taco_20231031_160",
+    "taco_20231103_206",
+    "taco_20231105_009",
+    "taco_20231105_011",
+    "taco_20231105_014",
+    "taco_20231105_019",
+    "taco_20231105_062"
+   ],
+   "pour_o": [
+    "taco_20230917_032",
+    "taco_20230917_034",
+    "taco_20230930_129"
+   ],
+   "pour_s": [
+    "taco_20230928_021"
+   ],
+   "put_in_s": [
+    "taco_20231020_087"
+   ],
+   "put_out_s": [
+    "taco_20231015_079"
+   ],
+   "scrape_off_o": [
+    "taco_20231024_133"
+   ],
+   "skim_off_s": [
+    "taco_20230928_020",
+    "taco_20230928_023",
+    "taco_20231015_080"
+   ],
+   "smear_o": [
+    "taco_20231104_029"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_bowl_3": {
+  "type": "bowl",
+  "original": "118_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231027_043"
+   ],
+   "empty_s": [
+    "taco_20231024_217"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20231020_260",
+    "taco_20231024_142",
+    "taco_20231024_143",
+    "taco_20231024_144",
+    "taco_20231024_146",
+    "taco_20231024_147"
+   ],
+   "pour_s": [
+    "taco_20231024_216"
+   ],
+   "put_in_s": [
+    "taco_20231013_035",
+    "taco_20231024_213"
+   ],
+   "put_out_s": [
+    "taco_20231024_214"
+   ],
+   "scrape_off_o": [
+    "taco_20231024_145"
+   ],
+   "skim_off_s": [
+    "taco_20231013_037",
+    "taco_20231024_215"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_bowl_4": {
+  "type": "bowl",
+  "original": "146_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20230927_027",
+    "taco_20230927_035"
+   ],
+   "dust_o": [
+    "taco_20230927_028"
+   ],
+   "empty_o": [
+    "taco_20230927_022",
+    "taco_20230928_027",
+    "taco_20230930_136"
+   ],
+   "empty_s": [
+    "taco_20230930_134"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20230927_019",
+    "taco_20230927_036",
+    "taco_20230930_069",
+    "taco_20230930_070",
+    "taco_20230930_072",
+    "taco_20230930_073",
+    "taco_20231020_262"
+   ],
+   "pour_o": [
+    "taco_20230927_021",
+    "taco_20230928_026",
+    "taco_20230930_135"
+   ],
+   "pour_s": [
+    "taco_20230928_028",
+    "taco_20230930_137"
+   ],
+   "put_in_s": [
+    "taco_20230926_014"
+   ],
+   "scrape_off_o": [
+    "taco_20230930_071"
+   ],
+   "skim_off_o": [
+    "taco_20230927_020"
+   ],
+   "skim_off_s": [
+    "taco_20230926_015"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_bowl_5": {
+  "type": "bowl",
+  "original": "174_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231005_194",
+    "taco_20231013_288"
+   ],
+   "dust_o": [
+    "taco_20231005_195"
+   ],
+   "empty_o": [
+    "taco_20231006_260"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20231005_137",
+    "taco_20231006_030",
+    "taco_20231006_031",
+    "taco_20231013_289"
+   ],
+   "pour_s": [
+    "taco_20231006_261"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_bowl_6": {
+  "type": "bowl",
+  "original": "180_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231005_196",
+    "taco_20231027_027"
+   ],
+   "dust_o": [
+    "taco_20231005_197"
+   ],
+   "empty_o": [
+    "taco_20231006_264"
+   ],
+   "empty_s": [
+    "taco_20231006_266",
+    "taco_20231024_247"
+   ],
+   "measure_o": [
+    "taco_20231104_093"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20231024_154",
+    "taco_20231024_155",
+    "taco_20231024_156",
+    "taco_20231024_158",
+    "taco_20231024_159",
+    "taco_20231031_162",
+    "taco_20231104_179",
+    "taco_20231104_180",
+    "taco_20231104_181",
+    "taco_20231104_182",
+    "taco_20231104_183",
+    "taco_20231104_184"
+   ],
+   "pour_o": [
+    "taco_20231006_263"
+   ],
+   "pour_s": [
+    "taco_20231006_265",
+    "taco_20231024_246"
+   ],
+   "put_in_s": [
+    "taco_20231005_137",
+    "taco_20231015_090",
+    "taco_20231024_243"
+   ],
+   "put_out_s": [
+    "taco_20231015_091",
+    "taco_20231024_244"
+   ],
+   "scrape_off_o": [
+    "taco_20231024_157"
+   ],
+   "skim_off_s": [
+    "taco_20231015_092",
+    "taco_20231024_245"
+   ],
+   "smear_o": [
+    "taco_20231104_031"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_bowl_7": {
+  "type": "bowl",
+  "original": "189_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231027_029"
+   ],
+   "dust_o": [
+    "taco_20231005_199"
+   ],
+   "empty_o": [
+    "taco_20231006_268"
+   ],
+   "empty_s": [
+    "taco_20231024_278"
+   ],
+   "measure_o": [
+    "taco_20231104_095"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20231005_064",
+    "taco_20231005_065",
+    "taco_20231005_066",
+    "taco_20231005_113",
+    "taco_20231005_114",
+    "taco_20231005_115",
+    "taco_20231013_293",
+    "taco_20231020_270",
+    "taco_20231024_170",
+    "taco_20231024_171",
+    "taco_20231031_164",
+    "taco_20231104_194",
+    "taco_20231104_196",
+    "taco_20231104_201"
+   ],
+   "pour_o": [
+    "taco_20231006_267"
+   ],
+   "pour_s": [
+    "taco_20231024_277"
+   ],
+   "put_in_s": [
+    "taco_20231024_274"
+   ],
+   "put_out_s": [
+    "taco_20231024_275"
+   ],
+   "scrape_off_o": [
+    "taco_20231024_169"
+   ],
+   "skim_off_s": [
+    "taco_20231024_276"
+   ],
+   "smear_o": [
+    "taco_20231104_041"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_bowl_8": {
+  "type": "bowl",
+  "original": "190_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231027_031"
+   ],
+   "empty_o": [
+    "taco_20231013_119",
+    "taco_20231019_002"
+   ],
+   "empty_s": [
+    "taco_20231013_114",
+    "taco_20231019_006"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20231013_135",
+    "taco_20231020_268",
+    "taco_20231024_178",
+    "taco_20231024_179",
+    "taco_20231024_181",
+    "taco_20231024_182",
+    "taco_20231024_185"
+   ],
+   "pour_o": [
+    "taco_20231013_118",
+    "taco_20231019_001"
+   ],
+   "pour_s": [
+    "taco_20231019_005"
+   ],
+   "put_in_s": [
+    "taco_20231013_130"
+   ],
+   "put_out_o": [
+    "taco_20231013_136"
+   ],
+   "put_out_s": [
+    "taco_20231013_131"
+   ],
+   "scrape_off_o": [
+    "taco_20231024_180"
+   ],
+   "skim_off_o": [
+    "taco_20231013_117"
+   ],
+   "skim_off_s": [
+    "taco_20231013_132"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_bowl_9": {
+  "type": "bowl",
+  "original": "191_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231013_296"
+   ],
+   "empty_o": [
+    "taco_20231013_114",
+    "taco_20231019_010"
+   ],
+   "empty_s": [
+    "taco_20231013_119",
+    "taco_20231019_014"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20231013_155",
+    "taco_20231013_297"
+   ],
+   "pour_o": [
+    "taco_20231013_158",
+    "taco_20231019_009"
+   ],
+   "pour_s": [
+    "taco_20231013_118",
+    "taco_20231019_013"
+   ],
+   "put_in_s": [
+    "taco_20231013_140",
+    "taco_20231020_170"
+   ],
+   "put_out_o": [
+    "taco_20231013_146"
+   ],
+   "put_out_s": [
+    "taco_20231013_141",
+    "taco_20231020_171"
+   ],
+   "skim_off_o": [
+    "taco_20231013_157"
+   ],
+   "skim_off_s": [
+    "taco_20231013_117",
+    "taco_20231020_172"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_box_0": {
+  "type": "box",
+  "original": "087_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231005_200",
+    "taco_20231013_302",
+    "taco_20231103_070"
+   ],
+   "dust_o": [
+    "taco_20230930_031",
+    "taco_20231013_303"
+   ],
+   "empty_s": [
+    "taco_20231027_151"
+   ],
+   "fill_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "hit_o": [
+    "taco_20231031_178"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20231104_203"
+   ],
+   "pour_s": [
+    "taco_20231027_150"
+   ],
+   "smear_o": [
+    "taco_20231103_071"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_box_1": {
+  "type": "box",
+  "original": "093_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20230928_046",
+    "taco_20230928_053",
+    "taco_20231103_074"
+   ],
+   "dust_o": [
+    "taco_20230928_047",
+    "taco_20231013_305"
+   ],
+   "empty_o": [
+    "taco_20230927_050"
+   ],
+   "empty_s": [
+    "taco_20230927_048"
+   ],
+   "hit_o": [
+    "taco_20231002_057"
+   ],
+   "measure_o": [
+    "taco_20231102_004"
+   ],
+   "open_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20231104_205"
+   ],
+   "pour_o": [
+    "taco_20230927_049"
+   ],
+   "pour_s": [
+    "taco_20230927_047"
+   ],
+   "smear_o": [
+    "taco_20231010_179",
+    "taco_20231103_075"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_box_2": {
+  "type": "box",
+  "original": "103_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231103_078",
+    "taco_20231104_009"
+   ],
+   "dust_o": [
+    "taco_20231104_010"
+   ],
+   "empty_s": [
+    "taco_20231027_163"
+   ],
+   "hit_o": [
+    "taco_20231031_182"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_s": [
+    "taco_20231027_162"
+   ],
+   "screw_o": [
+    "taco_20231102_009"
+   ],
+   "smear_o": [
+    "taco_20231010_188",
+    "taco_20231103_079"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_box_3": {
+  "type": "box",
+  "original": "104_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231006_155"
+   ],
+   "dust_o": [
+    "taco_20231005_207",
+    "taco_20231013_309"
+   ],
+   "empty_s": [
+    "taco_20231027_159"
+   ],
+   "hit_o": [
+    "taco_20231031_184"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_s": [
+    "taco_20231027_158"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_box_4": {
+  "type": "box",
+  "original": "105_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231006_157",
+    "taco_20231103_086"
+   ],
+   "dust_o": [
+    "taco_20231005_209"
+   ],
+   "fill_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "hit_o": [
+    "taco_20231031_186"
+   ],
+   "measure_o": [
+    "taco_20231102_022"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20231104_211"
+   ],
+   "pour_s": [
+    "taco_20231027_166"
+   ],
+   "smear_o": [
+    "taco_20231103_087"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_box_5": {
+  "type": "box",
+  "original": "121_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231013_312"
+   ],
+   "dust_o": [
+    "taco_20231005_211",
+    "taco_20231013_313"
+   ],
+   "empty_s": [
+    "taco_20231010_177",
+    "taco_20231027_171"
+   ],
+   "fill_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "hit_o": [
+    "taco_20231031_188"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20231104_213"
+   ],
+   "pour_s": [
+    "taco_20231027_172"
+   ],
+   "screw_o": [
+    "taco_20231102_027"
+   ],
+   "smear_o": [
+    "taco_20231010_183"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_box_6": {
+  "type": "box",
+  "original": "136_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20230927_029"
+   ],
+   "dust_o": [
+    "taco_20230927_030"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_box_7": {
+  "type": "box",
+  "original": "137_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231103_095"
+   ],
+   "dust_o": [
+    "taco_20230930_037"
+   ],
+   "empty_s": [
+    "taco_20231027_177"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20231104_215"
+   ],
+   "pour_s": [
+    "taco_20231027_174"
+   ],
+   "smear_o": [
+    "taco_20231010_184"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wipe_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_box_8": {
+  "type": "box",
+  "original": "143_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20230930_038",
+    "taco_20231013_316",
+    "taco_20231103_097"
+   ],
+   "dust_o": [
+    "taco_20230930_039",
+    "taco_20231013_317"
+   ],
+   "fill_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "hit_o": [
+    "taco_20231002_058"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20231104_217"
+   ],
+   "pour_s": [
+    "taco_20231027_178"
+   ],
+   "screw_o": [
+    "taco_20231102_045"
+   ],
+   "smear_o": [
+    "taco_20231010_193"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_brush_0": {
+  "type": "brush",
+  "original": "001_cm.obj",
+  "actions": {
+   "brush_s": [
+    "taco_20230930_034",
+    "taco_20231103_170"
+   ],
+   "dust_s": [
+    "taco_20230930_029",
+    "taco_20230930_031",
+    "taco_20231103_173"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrub_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_brush_1": {
+  "type": "brush",
+  "original": "006_cm.obj",
+  "actions": {
+   "brush_s": [
+    "taco_20231026_001"
+   ],
+   "dust_s": [
+    "taco_20231103_174",
+    "taco_20231103_185",
+    "taco_20231103_189",
+    "taco_20231103_191"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrub_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_brush_10": {
+  "type": "brush",
+  "original": "178_cm.obj",
+  "actions": {
+   "brush_s": [
+    "taco_20231005_186",
+    "taco_20231005_200",
+    "taco_20231006_207",
+    "taco_20231006_217",
+    "taco_20231027_001"
+   ],
+   "dust_s": [
+    "taco_20231005_187",
+    "taco_20231005_201",
+    "taco_20231006_210",
+    "taco_20231006_216",
+    "taco_20231006_235"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "sweep_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_brush_11": {
+  "type": "brush",
+  "original": "179_cm.obj",
+  "actions": {
+   "brush_s": [
+    "taco_20231006_119",
+    "taco_20231027_011"
+   ],
+   "dust_s": [
+    "taco_20231005_217",
+    "taco_20231005_225",
+    "taco_20231005_244",
+    "taco_20231006_120"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrub_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_brush_2": {
+  "type": "brush",
+  "original": "035_cm.obj",
+  "actions": {
+   "brush_s": [
+    "taco_20230919_026",
+    "taco_20230919_030",
+    "taco_20230919_036",
+    "taco_20230919_038",
+    "taco_20230919_040",
+    "taco_20231103_153"
+   ],
+   "dust_s": [
+    "taco_20230926_042",
+    "taco_20230928_051",
+    "taco_20231103_154"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "sweep_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_brush_3": {
+  "type": "brush",
+  "original": "036_cm.obj",
+  "actions": {
+   "brush_s": [
+    "taco_20230927_023",
+    "taco_20230927_025",
+    "taco_20231027_021",
+    "taco_20231103_157"
+   ],
+   "dust_s": [
+    "taco_20230927_024",
+    "taco_20230927_026",
+    "taco_20231103_158"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrub_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_brush_4": {
+  "type": "brush",
+  "original": "041_cm.obj",
+  "actions": {
+   "brush_s": [
+    "taco_20230919_043",
+    "taco_20231103_161"
+   ],
+   "dust_s": [
+    "taco_20231103_162"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrub_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_brush_5": {
+  "type": "brush",
+  "original": "068_cm.obj",
+  "actions": {
+   "brush_s": [
+    "taco_20230929_037",
+    "taco_20231103_166"
+   ],
+   "dust_s": [
+    "taco_20230929_038",
+    "taco_20231103_169"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrub_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_brush_6": {
+  "type": "brush",
+  "original": "069_cm.obj",
+  "actions": {
+   "brush_s": [
+    "taco_20231026_020"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrub_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_brush_7": {
+  "type": "brush",
+  "original": "071_cm.obj",
+  "actions": {
+   "brush_s": [
+    "taco_20230927_027",
+    "taco_20230927_029",
+    "taco_20230930_040",
+    "taco_20230930_048",
+    "taco_20231026_011"
+   ],
+   "dust_s": [
+    "taco_20230927_028",
+    "taco_20230927_030",
+    "taco_20230930_041",
+    "taco_20230930_049"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrub_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_brush_8": {
+  "type": "brush",
+  "original": "072_cm.obj",
+  "actions": {
+   "brush_s": [
+    "taco_20230928_044",
+    "taco_20230928_046"
+   ],
+   "dust_s": [
+    "taco_20230928_045",
+    "taco_20230928_047"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrub_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_brush_9": {
+  "type": "brush",
+  "original": "171_cm.obj",
+  "actions": {
+   "brush_s": [
+    "taco_20231005_184",
+    "taco_20231006_145",
+    "taco_20231006_155",
+    "taco_20231006_165",
+    "taco_20231006_175"
+   ],
+   "dust_s": [
+    "taco_20231005_185",
+    "taco_20231006_138",
+    "taco_20231006_158",
+    "taco_20231006_166",
+    "taco_20231006_176",
+    "taco_20231006_194"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrub_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_cup_0": {
+  "type": "cup",
+  "original": "007_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231026_001"
+   ],
+   "dust_o": [
+    "taco_20231006_194"
+   ],
+   "empty_o": [
+    "taco_20230927_040",
+    "taco_20231031_026"
+   ],
+   "empty_s": [
+    "taco_20230927_042",
+    "taco_20231019_038"
+   ],
+   "fill_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "measure_o": [
+    "taco_20231104_101"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_o": [
+    "taco_20230917_036",
+    "taco_20230927_039"
+   ],
+   "pour_s": [
+    "taco_20230927_041",
+    "taco_20231019_037"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_cup_1": {
+  "type": "cup",
+  "original": "008_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231026_003"
+   ],
+   "dust_o": [
+    "taco_20231005_246"
+   ],
+   "empty_o": [
+    "taco_20231031_034"
+   ],
+   "empty_s": [
+    "taco_20231019_044"
+   ],
+   "measure_o": [
+    "taco_20231104_103"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_o": [
+    "taco_20231031_033"
+   ],
+   "pour_s": [
+    "taco_20231019_043"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_cup_10": {
+  "type": "cup",
+  "original": "167_cm.obj",
+  "actions": {
+   "dust_o": [
+    "taco_20231005_255"
+   ],
+   "measure_o": [
+    "taco_20231104_133"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_cup_11": {
+  "type": "cup",
+  "original": "168_cm.obj",
+  "actions": {
+   "dust_o": [
+    "taco_20231006_205"
+   ],
+   "empty_o": [
+    "taco_20231006_266"
+   ],
+   "empty_s": [
+    "taco_20231006_260"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_o": [
+    "taco_20231006_261"
+   ],
+   "pour_s": [
+    "taco_20231006_263"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_cup_12": {
+  "type": "cup",
+  "original": "187_cm.obj",
+  "actions": {
+   "empty_o": [
+    "taco_20231006_278",
+    "taco_20231010_177"
+   ],
+   "empty_s": [
+    "taco_20231006_276"
+   ],
+   "measure_o": [
+    "taco_20231104_135"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_o": [
+    "taco_20231006_277"
+   ],
+   "pour_s": [
+    "taco_20231006_275"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_cup_2": {
+  "type": "cup",
+  "original": "009_cm.obj",
+  "actions": {
+   "dust_o": [
+    "taco_20231005_244"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_o": [
+    "taco_20230917_041",
+    "taco_20230917_042"
+   ],
+   "pour_s": [
+    "taco_20231019_033"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_cup_3": {
+  "type": "cup",
+  "original": "080_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231026_005"
+   ],
+   "dust_o": [
+    "taco_20231006_196"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_s": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_cup_4": {
+  "type": "cup",
+  "original": "095_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231026_007"
+   ],
+   "dust_o": [
+    "taco_20231005_248"
+   ],
+   "empty_o": [
+    "taco_20230928_033"
+   ],
+   "empty_s": [
+    "taco_20230928_027",
+    "taco_20230928_031"
+   ],
+   "measure_o": [
+    "taco_20231104_106"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_o": [
+    "taco_20230928_028",
+    "taco_20230928_032"
+   ],
+   "pour_s": [
+    "taco_20230928_026",
+    "taco_20230928_030"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_cup_5": {
+  "type": "cup",
+  "original": "098_cm.obj",
+  "actions": {
+   "dust_o": [
+    "taco_20231006_240"
+   ],
+   "empty_o": [
+    "taco_20230929_032"
+   ],
+   "measure_o": [
+    "taco_20231104_107"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_o": [
+    "taco_20230929_031"
+   ],
+   "pour_s": [
+    "taco_20230929_029"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_cup_6": {
+  "type": "cup",
+  "original": "099_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231026_011"
+   ],
+   "dust_o": [
+    "taco_20231005_250"
+   ],
+   "empty_o": [
+    "taco_20230930_124"
+   ],
+   "empty_s": [
+    "taco_20230930_122"
+   ],
+   "measure_o": [
+    "taco_20231104_109"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_o": [
+    "taco_20230930_123"
+   ],
+   "pour_s": [
+    "taco_20230930_121"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_cup_7": {
+  "type": "cup",
+  "original": "100_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231026_013"
+   ],
+   "dust_o": [
+    "taco_20231005_251"
+   ],
+   "empty_s": [
+    "taco_20230929_026"
+   ],
+   "measure_o": [
+    "taco_20231104_111"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_o": [
+    "taco_20230929_027"
+   ],
+   "pour_s": [
+    "taco_20230929_025"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_cup_8": {
+  "type": "cup",
+  "original": "107_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231026_017"
+   ],
+   "dust_o": [
+    "taco_20231005_253"
+   ],
+   "measure_o": [
+    "taco_20231104_115"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_s": [
+    "taco_20231005_258"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_cup_9": {
+  "type": "cup",
+  "original": "155_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231026_020"
+   ],
+   "dust_o": [
+    "taco_20231005_254"
+   ],
+   "measure_o": [
+    "taco_20231104_131"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_o": [
+    "taco_20231005_258"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_eraser_0": {
+  "type": "eraser",
+  "original": "065_cm.obj",
+  "actions": {
+   "brush_s": [
+    "taco_20231027_027",
+    "taco_20231103_001",
+    "taco_20231103_048",
+    "taco_20231103_099"
+   ],
+   "erase_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "smear_s": [
+    "taco_20231104_026",
+    "taco_20231104_049"
+   ],
+   "wipe_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_eraser_1": {
+  "type": "eraser",
+  "original": "066_cm.obj",
+  "actions": {
+   "brush_s": [
+    "taco_20231103_017",
+    "taco_20231103_033",
+    "taco_20231103_056",
+    "taco_20231103_101"
+   ],
+   "erase_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "smear_s": [
+    "taco_20231104_033",
+    "taco_20231104_055"
+   ],
+   "wipe_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_eraser_2": {
+  "type": "eraser",
+  "original": "067_cm.obj",
+  "actions": {
+   "brush_s": [
+    "taco_20231027_045",
+    "taco_20231103_009",
+    "taco_20231103_042",
+    "taco_20231103_103"
+   ],
+   "erase_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "smear_s": [
+    "taco_20231104_041",
+    "taco_20231104_061"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_eraser_3": {
+  "type": "eraser",
+  "original": "078_cm.obj",
+  "actions": {
+   "brush_s": [
+    "taco_20231103_070",
+    "taco_20231103_105"
+   ],
+   "erase_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "smear_s": [
+    "taco_20230930_061",
+    "taco_20231103_071"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_eraser_4": {
+  "type": "eraser",
+  "original": "123_cm.obj",
+  "actions": {
+   "brush_s": [
+    "taco_20231103_086"
+   ],
+   "erase_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "smear_s": [
+    "taco_20231103_087"
+   ],
+   "wipe_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_eraser_5": {
+  "type": "eraser",
+  "original": "176_cm.obj",
+  "actions": {
+   "brush_s": [
+    "taco_20231027_037",
+    "taco_20231103_094",
+    "taco_20231103_108"
+   ],
+   "erase_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_glue gun_0": {
+  "type": "glue gun",
+  "original": "043_cm.obj",
+  "actions": {
+   "glue_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "heat_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "smear_s": [
+    "taco_20231010_179"
+   ]
+  }
+ },
+ "taco_glue gun_1": {
+  "type": "glue gun",
+  "original": "048_cm.obj",
+  "actions": {
+   "glue_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "heat_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "smear_s": [
+    "taco_20231010_187"
+   ]
+  }
+ },
+ "taco_glue gun_2": {
+  "type": "glue gun",
+  "original": "077_cm.obj",
+  "actions": {
+   "dispense_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "smear_s": [
+    "taco_20231010_194"
+   ],
+   "wipe_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_hammer_0": {
+  "type": "hammer",
+  "original": "110_cm.obj",
+  "actions": {
+   "hit_s": [
+    "taco_20231031_178"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pull_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wipe_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_hammer_1": {
+  "type": "hammer",
+  "original": "139_cm.obj",
+  "actions": {
+   "hit_s": [
+    "taco_20231002_057",
+    "taco_20231002_062",
+    "taco_20231102_051"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pull_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wipe_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_hammer_2": {
+  "type": "hammer",
+  "original": "142_cm.obj",
+  "actions": {
+   "hit_s": [
+    "taco_20231102_053"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pull_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wipe_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_hammer_3": {
+  "type": "hammer",
+  "original": "144_cm.obj",
+  "actions": {
+   "hit_s": [
+    "taco_20231102_002"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pull_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wipe_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_helmet_0": {
+  "type": "helmet",
+  "original": "038_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20230919_040"
+   ],
+   "hit_o": [
+    "taco_20231002_062"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wear_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wipe_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_helmet_1": {
+  "type": "helmet",
+  "original": "039_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20230919_041"
+   ],
+   "hit_o": [
+    "taco_20231002_063"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wear_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_helmet_2": {
+  "type": "helmet",
+  "original": "051_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20230919_042"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wear_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_helmet_3": {
+  "type": "helmet",
+  "original": "086_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231027_007"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wear_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wipe_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_helmet_4": {
+  "type": "helmet",
+  "original": "102_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231027_009"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wear_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_kettle_0": {
+  "type": "kettle",
+  "original": "029_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20230930_040",
+    "taco_20231103_099"
+   ],
+   "dust_o": [
+    "taco_20230930_041"
+   ],
+   "empty_o": [
+    "taco_20231031_006",
+    "taco_20231031_030"
+   ],
+   "empty_s": [
+    "taco_20231031_002",
+    "taco_20231031_026"
+   ],
+   "fill_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_o": [
+    "taco_20231031_005",
+    "taco_20231031_029"
+   ],
+   "pour_s": [
+    "taco_20230917_036",
+    "taco_20230917_045",
+    "taco_20231031_001"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_kettle_1": {
+  "type": "kettle",
+  "original": "030_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231103_105"
+   ],
+   "dust_o": [
+    "taco_20230930_043"
+   ],
+   "empty_o": [
+    "taco_20230926_048"
+   ],
+   "empty_s": [
+    "taco_20231031_006",
+    "taco_20231031_058"
+   ],
+   "fill_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_o": [
+    "taco_20230926_047"
+   ],
+   "pour_s": [
+    "taco_20230917_034",
+    "taco_20230917_037",
+    "taco_20230917_046",
+    "taco_20231031_005"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_kettle_2": {
+  "type": "kettle",
+  "original": "040_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20230930_044",
+    "taco_20231103_110"
+   ],
+   "dust_o": [
+    "taco_20230930_045"
+   ],
+   "empty_o": [
+    "taco_20231031_010",
+    "taco_20231031_046"
+   ],
+   "empty_s": [
+    "taco_20231031_014",
+    "taco_20231031_042"
+   ],
+   "fill_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_o": [
+    "taco_20231031_009",
+    "taco_20231031_045"
+   ],
+   "pour_s": [
+    "taco_20230930_149",
+    "taco_20231031_013",
+    "taco_20231031_041"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_kettle_3": {
+  "type": "kettle",
+  "original": "079_cm.obj",
+  "actions": {
+   "boil_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "brush_o": [
+    "taco_20231006_171",
+    "taco_20231103_113"
+   ],
+   "dust_o": [
+    "taco_20230930_047",
+    "taco_20231103_114"
+   ],
+   "empty_o": [
+    "taco_20230929_026",
+    "taco_20231031_103"
+   ],
+   "empty_s": [
+    "taco_20230926_048",
+    "taco_20230930_152",
+    "taco_20231031_107"
+   ],
+   "fill_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_o": [
+    "taco_20230929_025",
+    "taco_20231031_102"
+   ],
+   "pour_s": [
+    "taco_20230926_047",
+    "taco_20230929_027",
+    "taco_20230930_151",
+    "taco_20231031_106"
+   ]
+  }
+ },
+ "taco_kettle_4": {
+  "type": "kettle",
+  "original": "089_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231103_129",
+    "taco_20231103_166"
+   ],
+   "dust_o": [
+    "taco_20231103_130",
+    "taco_20231103_169"
+   ],
+   "empty_o": [
+    "taco_20231031_111"
+   ],
+   "empty_s": [
+    "taco_20231031_115"
+   ],
+   "fill_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_o": [
+    "taco_20231031_110"
+   ],
+   "pour_s": [
+    "taco_20231031_114"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_kettle_5": {
+  "type": "kettle",
+  "original": "199_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231103_137"
+   ],
+   "dust_o": [
+    "taco_20231103_138",
+    "taco_20231103_191"
+   ],
+   "empty_o": [
+    "taco_20231019_006"
+   ],
+   "empty_s": [
+    "taco_20231019_002"
+   ],
+   "fill_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_o": [
+    "taco_20231019_005"
+   ],
+   "pour_s": [
+    "taco_20231019_001"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_kettle_6": {
+  "type": "kettle",
+  "original": "215_cm.obj",
+  "actions": {
+   "boil_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "empty_o": [
+    "taco_20231019_038"
+   ],
+   "fill_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_o": [
+    "taco_20231019_033"
+   ]
+  }
+ },
+ "taco_kettle_7": {
+  "type": "kettle",
+  "original": "216_cm.obj",
+  "actions": {
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_o": [
+    "taco_20231019_045"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_knife_0": {
+  "type": "knife",
+  "original": "045_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20230929_003",
+    "taco_20231020_254"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrape_off_s": [
+    "taco_20230929_002",
+    "taco_20231031_126"
+   ],
+   "spread_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_knife_1": {
+  "type": "knife",
+  "original": "061_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20231013_039"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrape_off_s": [
+    "taco_20231013_038",
+    "taco_20231031_134"
+   ],
+   "sharpen_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_knife_2": {
+  "type": "knife",
+  "original": "063_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20231020_189"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrape_off_s": [
+    "taco_20231020_188",
+    "taco_20231031_142"
+   ],
+   "spread_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_knife_3": {
+  "type": "knife",
+  "original": "073_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20231013_063"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrape_off_s": [
+    "taco_20231013_062",
+    "taco_20231031_148"
+   ],
+   "spread_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_knife_4": {
+  "type": "knife",
+  "original": "074_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20231020_236"
+   ],
+   "peel_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_knife_5": {
+  "type": "knife",
+  "original": "120_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20231013_087"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrape_off_s": [
+    "taco_20231013_086",
+    "taco_20231031_156",
+    "taco_20231104_203"
+   ],
+   "spread_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_knife_6": {
+  "type": "knife",
+  "original": "122_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20230926_036"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrape_off_s": [
+    "taco_20230926_034"
+   ],
+   "spread_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_knife_7": {
+  "type": "knife",
+  "original": "202_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20231015_209"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrape_off_s": [
+    "taco_20231015_208",
+    "taco_20231031_162",
+    "taco_20231104_211"
+   ],
+   "spread_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_knife_8": {
+  "type": "knife",
+  "original": "205_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20231015_257"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrape_off_s": [
+    "taco_20231015_256",
+    "taco_20231031_170",
+    "taco_20231104_215"
+   ],
+   "spread_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_pan_0": {
+  "type": "pan",
+  "original": "027_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20230919_027",
+    "taco_20231013_170",
+    "taco_20231103_001"
+   ],
+   "dust_o": [
+    "taco_20231019_054"
+   ],
+   "fill_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20230923_001",
+    "taco_20230923_008",
+    "taco_20230923_019",
+    "taco_20230923_020",
+    "taco_20230926_002",
+    "taco_20230927_013",
+    "taco_20231005_015",
+    "taco_20231005_016",
+    "taco_20231005_019",
+    "taco_20231020_236"
+   ],
+   "scrape_off_o": [
+    "taco_20231005_018",
+    "taco_20231031_126"
+   ],
+   "skim_off_o": [
+    "taco_20230927_014"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_pan_1": {
+  "type": "pan",
+  "original": "028_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20230926_044",
+    "taco_20231019_057",
+    "taco_20231103_003"
+   ],
+   "cook_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "dust_o": [
+    "taco_20230926_042",
+    "taco_20231019_058"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20230926_011",
+    "taco_20230929_013",
+    "taco_20230930_001",
+    "taco_20230930_002",
+    "taco_20230930_004",
+    "taco_20230930_006",
+    "taco_20231005_023",
+    "taco_20231020_239"
+   ],
+   "put_in_o": [
+    "taco_20230926_010"
+   ],
+   "scrape_off_o": [
+    "taco_20230930_003",
+    "taco_20231031_129"
+   ],
+   "skim_off_o": [
+    "taco_20230929_018"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_pan_2": {
+  "type": "pan",
+  "original": "057_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20230919_026",
+    "taco_20230927_031",
+    "taco_20231103_005"
+   ],
+   "dust_o": [
+    "taco_20230927_024",
+    "taco_20230927_032"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20230923_009",
+    "taco_20230926_014",
+    "taco_20231006_037",
+    "taco_20231006_038",
+    "taco_20231006_040",
+    "taco_20231006_042",
+    "taco_20231020_240"
+   ],
+   "pour_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "put_in_o": [
+    "taco_20231006_036"
+   ],
+   "scrape_off_o": [
+    "taco_20230926_026",
+    "taco_20231031_130"
+   ],
+   "skim_off_o": [
+    "taco_20230926_015"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_pan_3": {
+  "type": "pan",
+  "original": "084_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231013_176",
+    "taco_20231103_007"
+   ],
+   "dust_o": [
+    "taco_20231013_177"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20230927_008",
+    "taco_20230927_010",
+    "taco_20230927_011",
+    "taco_20230927_012",
+    "taco_20230930_007",
+    "taco_20230930_008",
+    "taco_20231006_044"
+   ],
+   "put_in_o": [
+    "taco_20230927_007"
+   ],
+   "scrape_off_o": [
+    "taco_20230927_009",
+    "taco_20230930_009",
+    "taco_20231031_132"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_pan_4": {
+  "type": "pan",
+  "original": "085_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231013_250"
+   ],
+   "dust_o": [
+    "taco_20231013_215"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20231005_087",
+    "taco_20231005_107",
+    "taco_20231006_056",
+    "taco_20231020_244"
+   ],
+   "scrape_off_o": [
+    "taco_20231006_053"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_pan_5": {
+  "type": "pan",
+  "original": "192_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231013_180",
+    "taco_20231103_009"
+   ],
+   "dust_o": [
+    "taco_20231013_181"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20231013_001",
+    "taco_20231013_002",
+    "taco_20231013_003",
+    "taco_20231013_005",
+    "taco_20231013_006",
+    "taco_20231013_007",
+    "taco_20231013_021",
+    "taco_20231013_026",
+    "taco_20231013_027",
+    "taco_20231013_029",
+    "taco_20231013_030",
+    "taco_20231015_065",
+    "taco_20231020_144",
+    "taco_20231020_246"
+   ],
+   "pour_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "put_in_o": [
+    "taco_20231013_015"
+   ],
+   "scrape_off_o": [
+    "taco_20231013_011",
+    "taco_20231020_145",
+    "taco_20231031_142"
+   ],
+   "skim_off_o": [
+    "taco_20231013_031"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_pan_6": {
+  "type": "pan",
+  "original": "201_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231103_011"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20231020_017",
+    "taco_20231020_019",
+    "taco_20231020_021",
+    "taco_20231020_023",
+    "taco_20231020_025",
+    "taco_20231020_029",
+    "taco_20231020_248"
+   ],
+   "pour_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrape_off_o": [
+    "taco_20231020_020",
+    "taco_20231031_150"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_pan_7": {
+  "type": "pan",
+  "original": "213_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231103_013"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20231015_139",
+    "taco_20231020_047",
+    "taco_20231020_049",
+    "taco_20231020_050",
+    "taco_20231020_051",
+    "taco_20231020_087",
+    "taco_20231020_088",
+    "taco_20231020_250"
+   ],
+   "pour_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "put_in_o": [
+    "taco_20231020_052"
+   ],
+   "scrape_off_o": [
+    "taco_20231020_048",
+    "taco_20231031_144"
+   ],
+   "skim_off_o": [
+    "taco_20231020_089"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_pan_8": {
+  "type": "pan",
+  "original": "214_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231103_015"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20231015_153",
+    "taco_20231015_165",
+    "taco_20231020_100",
+    "taco_20231020_101",
+    "taco_20231020_102",
+    "taco_20231020_104",
+    "taco_20231020_105",
+    "taco_20231020_106",
+    "taco_20231020_252"
+   ],
+   "put_in_o": [
+    "taco_20231015_159"
+   ],
+   "scrape_off_o": [
+    "taco_20231020_103",
+    "taco_20231031_146"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_plate_0": {
+  "type": "plate",
+  "original": "005_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231013_182",
+    "taco_20231027_045"
+   ],
+   "dust_o": [
+    "taco_20231013_183"
+   ],
+   "empty_o": [
+    "taco_20230930_134",
+    "taco_20230930_142",
+    "taco_20231031_058"
+   ],
+   "empty_s": [
+    "taco_20230930_136",
+    "taco_20230930_144"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20230917_020",
+    "taco_20231013_039",
+    "taco_20231024_094",
+    "taco_20231024_095",
+    "taco_20231024_098",
+    "taco_20231024_099",
+    "taco_20231024_294",
+    "taco_20231104_117",
+    "taco_20231104_119",
+    "taco_20231104_121",
+    "taco_20231104_127",
+    "taco_20231104_129"
+   ],
+   "pour_o": [
+    "taco_20230930_141",
+    "taco_20231024_297",
+    "taco_20231031_057"
+   ],
+   "pour_s": [
+    "taco_20230930_135",
+    "taco_20230930_143"
+   ],
+   "put_out_o": [
+    "taco_20231024_295"
+   ],
+   "scrape_off_o": [
+    "taco_20230917_024",
+    "taco_20231013_038",
+    "taco_20231104_123"
+   ],
+   "skim_off_o": [
+    "taco_20231024_096",
+    "taco_20231024_296"
+   ],
+   "smear_o": [
+    "taco_20231010_194"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_plate_1": {
+  "type": "plate",
+  "original": "019_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20230919_030",
+    "taco_20231013_220",
+    "taco_20231027_048"
+   ],
+   "dust_o": [
+    "taco_20231019_082"
+   ],
+   "empty_o": [
+    "taco_20230927_048",
+    "taco_20231024_293",
+    "taco_20231031_062"
+   ],
+   "empty_s": [
+    "taco_20230927_050"
+   ],
+   "measure_o": [
+    "taco_20231104_067"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20230917_017",
+    "taco_20230917_021",
+    "taco_20230923_011",
+    "taco_20230926_003",
+    "taco_20230926_004",
+    "taco_20231013_065",
+    "taco_20231015_118",
+    "taco_20231024_083",
+    "taco_20231024_084",
+    "taco_20231024_088",
+    "taco_20231024_284",
+    "taco_20231104_143"
+   ],
+   "pour_o": [
+    "taco_20230927_047",
+    "taco_20231024_292",
+    "taco_20231031_061"
+   ],
+   "pour_s": [
+    "taco_20230927_049"
+   ],
+   "put_out_o": [
+    "taco_20231024_285"
+   ],
+   "scrape_off_o": [
+    "taco_20231013_064",
+    "taco_20231024_086",
+    "taco_20231104_140"
+   ],
+   "skim_off_o": [
+    "taco_20231024_085",
+    "taco_20231024_286"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_plate_10": {
+  "type": "plate",
+  "original": "165_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231013_274",
+    "taco_20231027_061"
+   ],
+   "dust_o": [
+    "taco_20231006_132",
+    "taco_20231013_203"
+   ],
+   "empty_o": [
+    "taco_20231027_163",
+    "taco_20231031_070"
+   ],
+   "measure_o": [
+    "taco_20231104_083"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20231005_029",
+    "taco_20231005_030",
+    "taco_20231005_031",
+    "taco_20231005_033",
+    "taco_20231005_035",
+    "taco_20231013_059",
+    "taco_20231024_013",
+    "taco_20231024_014",
+    "taco_20231024_017",
+    "taco_20231024_018"
+   ],
+   "pour_o": [
+    "taco_20231027_162",
+    "taco_20231031_069"
+   ],
+   "scrape_off_o": [
+    "taco_20231005_032",
+    "taco_20231013_058",
+    "taco_20231024_016"
+   ],
+   "skim_off_o": [
+    "taco_20231024_015"
+   ],
+   "smear_o": [
+    "taco_20231104_063"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_plate_11": {
+  "type": "plate",
+  "original": "166_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231005_184",
+    "taco_20231013_240",
+    "taco_20231027_063"
+   ],
+   "dust_o": [
+    "taco_20231005_185",
+    "taco_20231013_205"
+   ],
+   "empty_o": [
+    "taco_20231027_177",
+    "taco_20231031_074"
+   ],
+   "measure_o": [
+    "taco_20231104_085"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20231005_036",
+    "taco_20231005_037",
+    "taco_20231005_042",
+    "taco_20231005_059",
+    "taco_20231013_061",
+    "taco_20231024_001",
+    "taco_20231024_002",
+    "taco_20231024_005",
+    "taco_20231024_006"
+   ],
+   "pour_o": [
+    "taco_20231027_174",
+    "taco_20231031_073"
+   ],
+   "scrape_off_o": [
+    "taco_20231013_060",
+    "taco_20231024_004"
+   ],
+   "skim_off_o": [
+    "taco_20231024_003"
+   ],
+   "smear_o": [
+    "taco_20231104_065"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_plate_2": {
+  "type": "plate",
+  "original": "020_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20230919_031",
+    "taco_20231013_186"
+   ],
+   "dust_o": [
+    "taco_20230929_038",
+    "taco_20231013_187"
+   ],
+   "empty_o": [
+    "taco_20230928_037",
+    "taco_20230930_138",
+    "taco_20230930_144"
+   ],
+   "empty_s": [
+    "taco_20230928_035",
+    "taco_20230930_140",
+    "taco_20230930_142"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20230917_006",
+    "taco_20230917_022",
+    "taco_20230923_013",
+    "taco_20231013_043",
+    "taco_20231024_074",
+    "taco_20231024_077",
+    "taco_20231024_078",
+    "taco_20231024_274"
+   ],
+   "pour_o": [
+    "taco_20230917_044",
+    "taco_20230917_045",
+    "taco_20230928_036",
+    "taco_20230930_137",
+    "taco_20230930_143"
+   ],
+   "pour_s": [
+    "taco_20230928_034",
+    "taco_20230930_139",
+    "taco_20230930_141"
+   ],
+   "put_out_o": [
+    "taco_20231024_275"
+   ],
+   "scrape_off_o": [
+    "taco_20230917_026",
+    "taco_20230917_030",
+    "taco_20231013_042"
+   ],
+   "skim_off_o": [
+    "taco_20231024_075",
+    "taco_20231024_276"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_plate_3": {
+  "type": "plate",
+  "original": "021_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20230929_035",
+    "taco_20231013_188",
+    "taco_20231027_049"
+   ],
+   "dust_o": [
+    "taco_20230929_036",
+    "taco_20231013_189"
+   ],
+   "empty_o": [
+    "taco_20231027_127",
+    "taco_20231031_078"
+   ],
+   "measure_o": [
+    "taco_20231104_069"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20230917_019",
+    "taco_20230917_023",
+    "taco_20230926_040",
+    "taco_20231024_061",
+    "taco_20231024_062",
+    "taco_20231024_066",
+    "taco_20231104_151",
+    "taco_20231104_152",
+    "taco_20231104_153",
+    "taco_20231104_156",
+    "taco_20231104_157"
+   ],
+   "pour_o": [
+    "taco_20231027_126",
+    "taco_20231031_077"
+   ],
+   "scrape_off_o": [
+    "taco_20230917_027",
+    "taco_20230917_031",
+    "taco_20230926_038"
+   ],
+   "skim_off_o": [
+    "taco_20231024_063"
+   ],
+   "smear_o": [
+    "taco_20230927_055",
+    "taco_20231104_049"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_plate_4": {
+  "type": "plate",
+  "original": "049_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20230919_032",
+    "taco_20230927_033",
+    "taco_20231027_051"
+   ],
+   "dust_o": [
+    "taco_20230927_026",
+    "taco_20230927_034"
+   ],
+   "empty_o": [
+    "taco_20231024_257",
+    "taco_20231031_082"
+   ],
+   "measure_o": [
+    "taco_20231104_072"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20230926_036",
+    "taco_20231024_049",
+    "taco_20231024_050",
+    "taco_20231024_053",
+    "taco_20231024_054",
+    "taco_20231024_253"
+   ],
+   "pour_o": [
+    "taco_20231024_256",
+    "taco_20231031_081"
+   ],
+   "put_out_o": [
+    "taco_20231024_254"
+   ],
+   "scrape_off_o": [
+    "taco_20230926_034",
+    "taco_20231024_052"
+   ],
+   "skim_off_o": [
+    "taco_20231024_051",
+    "taco_20231024_255"
+   ],
+   "smear_o": [
+    "taco_20231104_051"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_plate_5": {
+  "type": "plate",
+  "original": "052_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20230919_033",
+    "taco_20231013_228",
+    "taco_20231027_053"
+   ],
+   "dust_o": [
+    "taco_20231013_229"
+   ],
+   "empty_o": [
+    "taco_20231024_247",
+    "taco_20231031_086"
+   ],
+   "measure_o": [
+    "taco_20231104_073"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20230929_005",
+    "taco_20231024_037",
+    "taco_20231024_038",
+    "taco_20231024_041",
+    "taco_20231024_042",
+    "taco_20231024_243",
+    "taco_20231104_165",
+    "taco_20231104_166",
+    "taco_20231104_167",
+    "taco_20231104_169",
+    "taco_20231104_170",
+    "taco_20231104_171"
+   ],
+   "pour_o": [
+    "taco_20231024_246",
+    "taco_20231031_085"
+   ],
+   "put_out_o": [
+    "taco_20231024_244"
+   ],
+   "scrape_off_o": [
+    "taco_20230929_006",
+    "taco_20231024_040",
+    "taco_20231104_168"
+   ],
+   "skim_off_o": [
+    "taco_20231024_039",
+    "taco_20231024_245"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_plate_6": {
+  "type": "plate",
+  "original": "125_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231013_266",
+    "taco_20231027_055"
+   ],
+   "dust_o": [
+    "taco_20231006_124",
+    "taco_20231013_231"
+   ],
+   "empty_o": [
+    "taco_20231024_237",
+    "taco_20231031_090"
+   ],
+   "measure_o": [
+    "taco_20231104_075"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20231013_051",
+    "taco_20231024_233",
+    "taco_20231027_101"
+   ],
+   "pour_o": [
+    "taco_20231024_236",
+    "taco_20231031_089"
+   ],
+   "put_out_o": [
+    "taco_20231024_234"
+   ],
+   "scrape_off_o": [
+    "taco_20231013_050"
+   ],
+   "skim_off_o": [
+    "taco_20231024_235"
+   ],
+   "smear_o": [
+    "taco_20231104_055"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_plate_7": {
+  "type": "plate",
+  "original": "135_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20230928_044",
+    "taco_20230928_052",
+    "taco_20231027_057"
+   ],
+   "dust_o": [
+    "taco_20230928_045",
+    "taco_20231013_233"
+   ],
+   "empty_o": [
+    "taco_20230928_022",
+    "taco_20231031_095"
+   ],
+   "measure_o": [
+    "taco_20231104_077"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20230927_015",
+    "taco_20231013_053",
+    "taco_20231027_107"
+   ],
+   "pour_o": [
+    "taco_20230927_017",
+    "taco_20231031_094"
+   ],
+   "put_out_o": [
+    "taco_20231024_224"
+   ],
+   "scrape_off_o": [
+    "taco_20231013_052"
+   ],
+   "skim_off_o": [
+    "taco_20230927_016"
+   ],
+   "smear_o": [
+    "taco_20231104_057"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_plate_8": {
+  "type": "plate",
+  "original": "158_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231013_234",
+    "taco_20231027_059"
+   ],
+   "dust_o": [
+    "taco_20231013_235"
+   ],
+   "empty_o": [
+    "taco_20230927_044",
+    "taco_20230928_031",
+    "taco_20231024_217"
+   ],
+   "empty_s": [
+    "taco_20230927_046",
+    "taco_20230928_033"
+   ],
+   "measure_o": [
+    "taco_20231104_079"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20230927_001",
+    "taco_20230927_002",
+    "taco_20230927_004",
+    "taco_20230927_005",
+    "taco_20230927_006",
+    "taco_20231013_079",
+    "taco_20231024_213",
+    "taco_20231027_109"
+   ],
+   "pour_o": [
+    "taco_20230928_030",
+    "taco_20231024_216",
+    "taco_20231031_098"
+   ],
+   "pour_s": [
+    "taco_20230927_045",
+    "taco_20230928_032"
+   ],
+   "put_out_o": [
+    "taco_20231024_214"
+   ],
+   "scrape_off_o": [
+    "taco_20230927_003",
+    "taco_20231013_054"
+   ],
+   "skim_off_o": [
+    "taco_20231024_215"
+   ],
+   "smear_o": [
+    "taco_20230930_061"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_plate_9": {
+  "type": "plate",
+  "original": "161_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231013_236",
+    "taco_20231103_064"
+   ],
+   "dust_o": [
+    "taco_20231006_130",
+    "taco_20231013_237"
+   ],
+   "empty_o": [
+    "taco_20230930_152",
+    "taco_20231027_151"
+   ],
+   "measure_o": [
+    "taco_20231104_081"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "taco_20230930_014",
+    "taco_20230930_063",
+    "taco_20230930_067",
+    "taco_20230930_068",
+    "taco_20231005_044",
+    "taco_20231005_047",
+    "taco_20231013_057",
+    "taco_20231024_025",
+    "taco_20231024_026",
+    "taco_20231024_029",
+    "taco_20231024_030"
+   ],
+   "pour_o": [
+    "taco_20230930_145",
+    "taco_20231027_150"
+   ],
+   "scrape_off_o": [
+    "taco_20230930_015",
+    "taco_20231013_056",
+    "taco_20231024_028"
+   ],
+   "skim_off_o": [
+    "taco_20231024_027"
+   ],
+   "smear_o": [
+    "taco_20231104_061"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_roller_0": {
+  "type": "roller",
+  "original": "031_cm.obj",
+  "actions": {
+   "brush_s": [
+    "taco_20230928_042",
+    "taco_20230928_043",
+    "taco_20231103_113",
+    "taco_20231103_197"
+   ],
+   "dust_s": [
+    "taco_20231103_114",
+    "taco_20231103_198"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "roll_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_roller_1": {
+  "type": "roller",
+  "original": "070_cm.obj",
+  "actions": {
+   "brush_s": [
+    "taco_20231013_170",
+    "taco_20231013_182",
+    "taco_20231103_117",
+    "taco_20231103_209"
+   ],
+   "dust_s": [
+    "taco_20231013_175",
+    "taco_20231013_183",
+    "taco_20231103_118",
+    "taco_20231103_210"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "roll_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_roller_2": {
+  "type": "roller",
+  "original": "076_cm.obj",
+  "actions": {
+   "brush_s": [
+    "taco_20230927_035",
+    "taco_20231103_121",
+    "taco_20231104_001"
+   ],
+   "dust_s": [
+    "taco_20230927_036",
+    "taco_20231103_124",
+    "taco_20231104_002"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "roll_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_roller_3": {
+  "type": "roller",
+  "original": "111_cm.obj",
+  "actions": {
+   "brush_s": [
+    "taco_20231013_206",
+    "taco_20231013_218",
+    "taco_20231104_013"
+   ],
+   "dust_s": [
+    "taco_20231013_211",
+    "taco_20231013_219",
+    "taco_20231104_014"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "roll_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_roller_4": {
+  "type": "roller",
+  "original": "113_cm.obj",
+  "actions": {
+   "brush_s": [
+    "taco_20231013_242",
+    "taco_20231013_254",
+    "taco_20231103_129"
+   ],
+   "dust_s": [
+    "taco_20231013_249",
+    "taco_20231013_255",
+    "taco_20231103_130"
+   ],
+   "paint_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "roll_s": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_roller_5": {
+  "type": "roller",
+  "original": "114_cm.obj",
+  "actions": {
+   "brush_s": [
+    "taco_20231013_278",
+    "taco_20231013_302",
+    "taco_20231103_135"
+   ],
+   "dust_s": [
+    "taco_20231013_279",
+    "taco_20231013_303",
+    "taco_20231103_134"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "roll_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_roller_6": {
+  "type": "roller",
+  "original": "115_cm.obj",
+  "actions": {
+   "brush_s": [
+    "taco_20231103_141"
+   ],
+   "dust_s": [
+    "taco_20231103_142"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "roll_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_roller_7": {
+  "type": "roller",
+  "original": "116_cm.obj",
+  "actions": {
+   "brush_s": [
+    "taco_20231019_053",
+    "taco_20231019_077"
+   ],
+   "dust_s": [
+    "taco_20231019_054",
+    "taco_20231019_078"
+   ],
+   "paint_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "roll_s": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_roller_8": {
+  "type": "roller",
+  "original": "164_cm.obj",
+  "actions": {
+   "brush_s": [
+    "taco_20230927_031",
+    "taco_20230927_033",
+    "taco_20230928_053",
+    "taco_20231103_145"
+   ],
+   "dust_s": [
+    "taco_20230927_032",
+    "taco_20230927_034",
+    "taco_20231103_146"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "roll_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_roller_9": {
+  "type": "roller",
+  "original": "195_cm.obj",
+  "actions": {
+   "brush_s": [
+    "taco_20231019_197",
+    "taco_20231019_221",
+    "taco_20231103_149"
+   ],
+   "dust_s": [
+    "taco_20231019_198",
+    "taco_20231019_222",
+    "taco_20231103_150"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "roll_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_ruler_0": {
+  "type": "ruler",
+  "original": "055_cm.obj",
+  "actions": {
+   "measure_s": [
+    "taco_20231102_004",
+    "taco_20231104_101"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wipe_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_ruler_1": {
+  "type": "ruler",
+  "original": "064_cm.obj",
+  "actions": {
+   "draw_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "measure_s": [
+    "taco_20231104_109"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wipe_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_ruler_2": {
+  "type": "ruler",
+  "original": "138_cm.obj",
+  "actions": {
+   "measure_s": [
+    "taco_20231102_008",
+    "taco_20231102_057",
+    "taco_20231104_067",
+    "taco_20231104_087"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_ruler_3": {
+  "type": "ruler",
+  "original": "140_cm.obj",
+  "actions": {
+   "measure_s": [
+    "taco_20231102_075",
+    "taco_20231104_072",
+    "taco_20231104_093"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wipe_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_ruler_4": {
+  "type": "ruler",
+  "original": "145_cm.obj",
+  "actions": {
+   "measure_s": [
+    "taco_20231102_077",
+    "taco_20231104_077"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wipe_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_ruler_5": {
+  "type": "ruler",
+  "original": "185_cm.obj",
+  "actions": {
+   "measure_s": [
+    "taco_20231104_131"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "push_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wipe_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_screwdriver_0": {
+  "type": "screwdriver",
+  "original": "058_cm.obj",
+  "actions": {
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pry_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "screw_s": [
+    "taco_20231102_009",
+    "taco_20231102_063"
+   ],
+   "wipe_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_screwdriver_1": {
+  "type": "screwdriver",
+  "original": "059_cm.obj",
+  "actions": {
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pry_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "screw_s": [
+    "taco_20231102_029",
+    "taco_20231102_065"
+   ],
+   "wipe_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_screwdriver_2": {
+  "type": "screwdriver",
+  "original": "147_cm.obj",
+  "actions": {
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "screw_s": [
+    "taco_20231102_013",
+    "taco_20231102_067"
+   ],
+   "unscrew_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wipe_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_soap_0": {
+  "type": "soap",
+  "original": "013_cm.obj",
+  "actions": {
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "rinse_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "smear_s": [
+    "taco_20230927_055"
+   ],
+   "wash_s": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_spatula_0": {
+  "type": "spatula",
+  "original": "026_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20231013_005",
+    "taco_20231027_065"
+   ],
+   "flip_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "put_in_s": [
+    "taco_20231013_001"
+   ],
+   "put_out_s": [
+    "taco_20231013_002"
+   ],
+   "skim_off_s": [
+    "taco_20231013_003"
+   ],
+   "stir_fry_s": [
+    "taco_20231013_006"
+   ],
+   "stir_s": [
+    "taco_20231013_007"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_spatula_1": {
+  "type": "spatula",
+  "original": "033_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20230917_020",
+    "taco_20231020_021",
+    "taco_20231027_071"
+   ],
+   "flip_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "put_in_s": [
+    "taco_20230926_003",
+    "taco_20231010_001"
+   ],
+   "put_out_s": [
+    "taco_20231010_002"
+   ],
+   "scrape_off_s": [
+    "taco_20230917_030",
+    "taco_20231010_004"
+   ],
+   "skim_off_s": [
+    "taco_20230926_002",
+    "taco_20230926_004"
+   ],
+   "stir_fry_s": [
+    "taco_20231020_029"
+   ],
+   "stir_s": [
+    "taco_20231020_023"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_spatula_10": {
+  "type": "spatula",
+  "original": "173_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20231024_110",
+    "taco_20231104_125"
+   ],
+   "flip_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "put_in_s": [
+    "taco_20231024_106",
+    "taco_20231104_117"
+   ],
+   "put_out_s": [
+    "taco_20231024_107",
+    "taco_20231104_119"
+   ],
+   "scrape_off_s": [
+    "taco_20231024_109",
+    "taco_20231104_123"
+   ],
+   "skim_off_s": [
+    "taco_20231024_108",
+    "taco_20231104_121"
+   ],
+   "stir_fry_s": [
+    "taco_20231104_127"
+   ],
+   "stir_s": [
+    "taco_20231024_111",
+    "taco_20231104_129"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_spatula_11": {
+  "type": "spatula",
+  "original": "181_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20231024_146",
+    "taco_20231104_155"
+   ],
+   "flip_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "put_in_s": [
+    "taco_20231006_001",
+    "taco_20231024_142",
+    "taco_20231104_151"
+   ],
+   "put_out_s": [
+    "taco_20231006_002",
+    "taco_20231024_143",
+    "taco_20231104_152"
+   ],
+   "scrape_off_s": [
+    "taco_20231006_004",
+    "taco_20231024_145",
+    "taco_20231104_154"
+   ],
+   "skim_off_s": [
+    "taco_20231006_003",
+    "taco_20231024_144",
+    "taco_20231104_153"
+   ],
+   "stir_fry_s": [
+    "taco_20231104_156"
+   ],
+   "stir_s": [
+    "taco_20231006_007",
+    "taco_20231024_147",
+    "taco_20231104_157"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_spatula_12": {
+  "type": "spatula",
+  "original": "182_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20231005_047",
+    "taco_20231024_181"
+   ],
+   "flip_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "put_in_s": [
+    "taco_20231005_043",
+    "taco_20231006_015",
+    "taco_20231024_178"
+   ],
+   "put_out_s": [
+    "taco_20231005_044",
+    "taco_20231006_016",
+    "taco_20231024_179"
+   ],
+   "scrape_off_s": [
+    "taco_20231005_046",
+    "taco_20231006_018",
+    "taco_20231024_180"
+   ],
+   "skim_off_s": [
+    "taco_20231005_045",
+    "taco_20231006_017",
+    "taco_20231024_185"
+   ],
+   "stir_s": [
+    "taco_20231005_049",
+    "taco_20231024_182"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_spatula_13": {
+  "type": "spatula",
+  "original": "184_cm.obj",
+  "actions": {
+   "flip_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "put_in_s": [
+    "taco_20231005_064"
+   ],
+   "put_out_s": [
+    "taco_20231005_065"
+   ],
+   "scrape_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "skim_off_s": [
+    "taco_20231005_066"
+   ]
+  }
+ },
+ "taco_spatula_14": {
+  "type": "spatula",
+  "original": "211_cm.obj",
+  "actions": {
+   "flip_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "put_in_s": [
+    "taco_20231015_117"
+   ],
+   "put_out_s": [
+    "taco_20231015_118"
+   ],
+   "scrape_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "stir_fry_s": [
+    "taco_20231015_115"
+   ]
+  }
+ },
+ "taco_spatula_2": {
+  "type": "spatula",
+  "original": "034_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20231020_035",
+    "taco_20231027_077"
+   ],
+   "flip_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "put_in_s": [
+    "taco_20230926_005",
+    "taco_20231020_031"
+   ],
+   "put_out_s": [
+    "taco_20231015_009"
+   ],
+   "scrape_off_s": [
+    "taco_20231020_041"
+   ],
+   "skim_off_s": [
+    "taco_20230926_006",
+    "taco_20231015_010"
+   ],
+   "stir_fry_s": [
+    "taco_20230923_001",
+    "taco_20230923_011"
+   ],
+   "stir_s": [
+    "taco_20231020_037"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_spatula_3": {
+  "type": "spatula",
+  "original": "046_cm.obj",
+  "actions": {
+   "flip_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "put_in_s": [
+    "taco_20231015_029"
+   ],
+   "put_out_s": [
+    "taco_20231015_023"
+   ],
+   "skim_off_s": [
+    "taco_20231015_024"
+   ],
+   "spread_s": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_spatula_4": {
+  "type": "spatula",
+  "original": "053_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20231020_104"
+   ],
+   "flip_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "put_in_s": [
+    "taco_20231013_008"
+   ],
+   "put_out_s": [
+    "taco_20231013_009"
+   ],
+   "scrape_off_s": [
+    "taco_20231013_011"
+   ],
+   "skim_off_s": [
+    "taco_20231013_010"
+   ],
+   "stir_fry_s": [
+    "taco_20230923_017",
+    "taco_20231013_013"
+   ],
+   "stir_s": [
+    "taco_20231013_014"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_spatula_5": {
+  "type": "spatula",
+  "original": "060_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20230927_004"
+   ],
+   "flip_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "put_in_s": [
+    "taco_20230927_001"
+   ],
+   "scrape_off_s": [
+    "taco_20230927_003"
+   ],
+   "skim_off_s": [
+    "taco_20230927_002"
+   ],
+   "stir_fry_s": [
+    "taco_20230927_005"
+   ],
+   "stir_s": [
+    "taco_20230927_006"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_spatula_6": {
+  "type": "spatula",
+  "original": "062_cm.obj",
+  "actions": {
+   "flip_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrape_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "stir_fry_s": [
+    "taco_20230923_007"
+   ],
+   "stir_s": [
+    "taco_20230923_008"
+   ]
+  }
+ },
+ "taco_spatula_7": {
+  "type": "spatula",
+  "original": "090_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20230930_004",
+    "taco_20230930_072",
+    "taco_20231005_033"
+   ],
+   "flip_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "put_in_s": [
+    "taco_20230930_001",
+    "taco_20230930_063",
+    "taco_20230930_069"
+   ],
+   "put_out_s": [
+    "taco_20231005_016",
+    "taco_20231005_030"
+   ],
+   "scrape_off_s": [
+    "taco_20230930_003",
+    "taco_20230930_065",
+    "taco_20230930_071"
+   ],
+   "skim_off_s": [
+    "taco_20230930_002",
+    "taco_20230930_064",
+    "taco_20230930_070"
+   ],
+   "stir_fry_s": [
+    "taco_20230930_067",
+    "taco_20231005_020"
+   ],
+   "stir_s": [
+    "taco_20230930_006",
+    "taco_20230930_068",
+    "taco_20230930_073"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_spatula_8": {
+  "type": "spatula",
+  "original": "091_cm.obj",
+  "actions": {
+   "flip_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrape_off_s": [
+    "taco_20230930_015"
+   ],
+   "skim_off_s": [
+    "taco_20230930_014"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_spatula_9": {
+  "type": "spatula",
+  "original": "130_cm.obj",
+  "actions": {
+   "flip_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "stir_s": [
+    "taco_20231002_055"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_spoon_0": {
+  "type": "spoon",
+  "original": "025_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20230917_017",
+    "taco_20231027_083"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "put_in_s": [
+    "taco_20230917_006",
+    "taco_20230926_010",
+    "taco_20231005_127"
+   ],
+   "put_out_s": [
+    "taco_20231005_128"
+   ],
+   "scoop_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrape_off_s": [
+    "taco_20230917_024",
+    "taco_20230926_026"
+   ],
+   "skim_off_s": [
+    "taco_20230926_011"
+   ],
+   "stir_fry_s": [
+    "taco_20230923_019"
+   ],
+   "stir_s": [
+    "taco_20230923_020"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_spoon_1": {
+  "type": "spoon",
+  "original": "032_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20230927_010",
+    "taco_20231105_017"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "put_in_s": [
+    "taco_20230927_007",
+    "taco_20231105_009"
+   ],
+   "put_out_s": [
+    "taco_20231105_011"
+   ],
+   "scoop_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrape_off_s": [
+    "taco_20230927_009",
+    "taco_20231105_028"
+   ],
+   "skim_off_s": [
+    "taco_20230927_008",
+    "taco_20231105_014"
+   ],
+   "stir_fry_s": [
+    "taco_20230927_011"
+   ],
+   "stir_s": [
+    "taco_20230927_012",
+    "taco_20231105_019"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_spoon_10": {
+  "type": "spoon",
+  "original": "209_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20231020_146",
+    "taco_20231027_103"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "put_in_s": [
+    "taco_20231020_142",
+    "taco_20231105_067"
+   ],
+   "put_out_s": [
+    "taco_20231020_143",
+    "taco_20231105_068"
+   ],
+   "scoop_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrape_off_s": [
+    "taco_20231020_145"
+   ],
+   "skim_off_s": [
+    "taco_20231020_144"
+   ],
+   "stir_fry_s": [
+    "taco_20231020_147"
+   ],
+   "stir_s": [
+    "taco_20231020_148"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_spoon_11": {
+  "type": "spoon",
+  "original": "210_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20231020_160"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "put_in_s": [
+    "taco_20231020_156"
+   ],
+   "put_out_s": [
+    "taco_20231020_157"
+   ],
+   "scoop_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrape_off_s": [
+    "taco_20231020_159"
+   ],
+   "skim_off_s": [
+    "taco_20231020_158"
+   ],
+   "stir_fry_s": [
+    "taco_20231020_161"
+   ],
+   "stir_s": [
+    "taco_20231020_162"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_spoon_2": {
+  "type": "spoon",
+  "original": "117_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20231020_049"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "put_in_s": [
+    "taco_20231020_052"
+   ],
+   "put_out_s": [
+    "taco_20231020_046"
+   ],
+   "scoop_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrape_off_s": [
+    "taco_20231020_048"
+   ],
+   "skim_off_s": [
+    "taco_20231005_087"
+   ],
+   "stir_fry_s": [
+    "taco_20231020_050"
+   ],
+   "stir_s": [
+    "taco_20231020_051"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_spoon_3": {
+  "type": "spoon",
+  "original": "134_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20231013_026"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "put_in_s": [
+    "taco_20231013_022"
+   ],
+   "scoop_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "stir_fry_s": [
+    "taco_20231013_027"
+   ],
+   "stir_s": [
+    "taco_20231013_028"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_spoon_4": {
+  "type": "spoon",
+  "original": "169_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20231020_063"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "put_in_s": [
+    "taco_20231020_059"
+   ],
+   "put_out_s": [
+    "taco_20231005_107"
+   ],
+   "scoop_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrape_off_s": [
+    "taco_20231020_062"
+   ],
+   "skim_off_s": [
+    "taco_20231005_101"
+   ],
+   "stir_fry_s": [
+    "taco_20231020_064"
+   ],
+   "stir_s": [
+    "taco_20231020_065"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_spoon_5": {
+  "type": "spoon",
+  "original": "170_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20231006_040",
+    "taco_20231027_089"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "put_in_s": [
+    "taco_20231005_113",
+    "taco_20231006_036"
+   ],
+   "put_out_s": [
+    "taco_20231005_114",
+    "taco_20231006_037"
+   ],
+   "scoop_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrape_off_s": [
+    "taco_20231006_039"
+   ],
+   "skim_off_s": [
+    "taco_20231005_115",
+    "taco_20231006_038"
+   ],
+   "stir_fry_s": [
+    "taco_20231020_078"
+   ],
+   "stir_s": [
+    "taco_20231006_042"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_spoon_6": {
+  "type": "spoon",
+  "original": "198_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20231024_005",
+    "taco_20231104_183"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "put_in_s": [
+    "taco_20231024_001",
+    "taco_20231104_179"
+   ],
+   "put_out_s": [
+    "taco_20231024_002",
+    "taco_20231104_180"
+   ],
+   "scoop_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrape_off_s": [
+    "taco_20231024_004",
+    "taco_20231104_182"
+   ],
+   "skim_off_s": [
+    "taco_20231024_003",
+    "taco_20231104_181"
+   ],
+   "stir_s": [
+    "taco_20231024_006",
+    "taco_20231104_184"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_spoon_7": {
+  "type": "spoon",
+  "original": "200_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20231024_041"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "put_in_s": [
+    "taco_20231024_037"
+   ],
+   "put_out_s": [
+    "taco_20231024_038"
+   ],
+   "scoop_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrape_off_s": [
+    "taco_20231024_040"
+   ],
+   "skim_off_s": [
+    "taco_20231024_039"
+   ],
+   "stir_s": [
+    "taco_20231024_042"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_spoon_8": {
+  "type": "spoon",
+  "original": "203_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20231105_052"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "put_in_s": [
+    "taco_20231015_159",
+    "taco_20231105_033"
+   ],
+   "put_out_s": [
+    "taco_20231015_139",
+    "taco_20231105_045"
+   ],
+   "scoop_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrape_off_s": [
+    "taco_20231105_050"
+   ],
+   "skim_off_s": [
+    "taco_20231105_037"
+   ],
+   "stir_s": [
+    "taco_20231015_165",
+    "taco_20231105_053"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_spoon_9": {
+  "type": "spoon",
+  "original": "206_cm.obj",
+  "actions": {
+   "cut_s": [
+    "taco_20231024_077",
+    "taco_20231105_064"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "put_in_s": [
+    "taco_20231024_073"
+   ],
+   "put_out_s": [
+    "taco_20231024_074",
+    "taco_20231105_058"
+   ],
+   "scoop_s": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "scrape_off_s": [
+    "taco_20231024_076",
+    "taco_20231105_062"
+   ],
+   "skim_off_s": [
+    "taco_20231024_075",
+    "taco_20231105_059"
+   ],
+   "stir_s": [
+    "taco_20231024_078",
+    "taco_20231105_066"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_teapot_0": {
+  "type": "teapot",
+  "original": "010_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20230930_048"
+   ],
+   "dust_o": [
+    "taco_20230930_049"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_s": [
+    "taco_20230917_032",
+    "taco_20230917_041",
+    "taco_20230917_044"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_teapot_1": {
+  "type": "teapot",
+  "original": "075_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231006_175"
+   ],
+   "dust_o": [
+    "taco_20231005_227"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_s": [
+    "taco_20231019_045"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_teapot_2": {
+  "type": "teapot",
+  "original": "088_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231006_219"
+   ],
+   "dust_o": [
+    "taco_20230930_053"
+   ],
+   "empty_o": [
+    "taco_20230927_042"
+   ],
+   "empty_s": [
+    "taco_20230927_040"
+   ],
+   "fill_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_o": [
+    "taco_20230927_041"
+   ],
+   "pour_s": [
+    "taco_20230927_039",
+    "taco_20231019_051"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_teapot_3": {
+  "type": "teapot",
+  "original": "094_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20230930_054"
+   ],
+   "dust_o": [
+    "taco_20230930_055"
+   ],
+   "empty_o": [
+    "taco_20230927_046"
+   ],
+   "empty_s": [
+    "taco_20230927_044"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_o": [
+    "taco_20230927_045"
+   ],
+   "pour_s": [
+    "taco_20231031_077"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_teapot_4": {
+  "type": "teapot",
+  "original": "096_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20230930_056"
+   ],
+   "dust_o": [
+    "taco_20231006_224"
+   ],
+   "empty_s": [
+    "taco_20231031_090"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_s": [
+    "taco_20231031_089"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_teapot_5": {
+  "type": "teapot",
+  "original": "097_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231006_183"
+   ],
+   "dust_o": [
+    "taco_20230930_059"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_s": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_teapot_6": {
+  "type": "teapot",
+  "original": "106_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231006_185"
+   ],
+   "dust_o": [
+    "taco_20231006_186"
+   ],
+   "empty_o": [
+    "taco_20231031_107"
+   ],
+   "empty_s": [
+    "taco_20231031_103"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_o": [
+    "taco_20231031_106"
+   ],
+   "pour_s": [
+    "taco_20231031_102"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_teapot_7": {
+  "type": "teapot",
+  "original": "157_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231006_187"
+   ],
+   "dust_o": [
+    "taco_20231006_188"
+   ],
+   "empty_o": [
+    "taco_20231031_115"
+   ],
+   "empty_s": [
+    "taco_20231031_111"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_o": [
+    "taco_20231031_114"
+   ],
+   "pour_s": [
+    "taco_20231031_110"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_teapot_8": {
+  "type": "teapot",
+  "original": "159_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231006_189"
+   ],
+   "dust_o": [
+    "taco_20231005_241"
+   ],
+   "empty_o": [
+    "taco_20231031_123"
+   ],
+   "empty_s": [
+    "taco_20231031_121"
+   ],
+   "fill_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_o": [
+    "taco_20231031_122"
+   ],
+   "pour_s": [
+    "taco_20231031_118"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_teapot_9": {
+  "type": "teapot",
+  "original": "160_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231006_233"
+   ],
+   "dust_o": [
+    "taco_20231005_243"
+   ],
+   "empty_o": [
+    "taco_20231031_121"
+   ],
+   "empty_s": [
+    "taco_20231031_123"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "place": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pour_o": [
+    "taco_20231031_118"
+   ],
+   "pour_s": [
+    "taco_20231031_122"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_toy_0": {
+  "type": "toy",
+  "original": "047_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20231027_021"
+   ],
+   "hit_o": [
+    "taco_20231102_051"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "stack_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_toy_1": {
+  "type": "toy",
+  "original": "081_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20230919_038"
+   ],
+   "hit_o": [
+    "taco_20231102_069"
+   ],
+   "measure_o": [
+    "taco_20231102_057"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "push_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "wash_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ },
+ "taco_toy_2": {
+  "type": "toy",
+  "original": "082_cm.obj",
+  "actions": {
+   "brush_o": [
+    "taco_20230919_039"
+   ],
+   "measure_o": [
+    "taco_20231102_073"
+   ],
+   "move_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "pick_o": [
+    "common_sense_gpt-5.6-luna"
+   ],
+   "screw_o": [
+    "taco_20231102_063"
+   ],
+   "wipe_o": [
+    "common_sense_gpt-5.6-luna"
+   ]
+  }
+ }
+}
